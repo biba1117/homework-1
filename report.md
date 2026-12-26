@@ -185,6 +185,8 @@ Ackermann 的計算量與 m、n 都有關，不能直接統一寫成 O(log n) �
 | 3 4 | 125 | 125 | 125 |
 
 輸入 5 1 時，因為超過程式的示範範圍，會顯示範圍錯誤，不會進入計算。
+<img width="974" height="228" alt="image" src="https://github.com/user-attachments/assets/65f28c91-4b20-43f2-acae-a8445df7cfd0" />
+
 
 ### 結論
 
