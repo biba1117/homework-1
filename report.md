@@ -463,17 +463,8 @@ int main() {
 
 輸入 3 a b c 時，輸出順序如下：
 
-```text
-{}
-{c}
-{b}
-{b, c}
-{a}
-{a, c}
-{a, b}
-{a, b, c}
-Total subsets: 8
-```
+<img width="982" height="406" alt="image" src="https://github.com/user-attachments/assets/d02f17b0-fe99-4091-812d-fc92f8a13ab6" />
+
 
 ### 結論
 
